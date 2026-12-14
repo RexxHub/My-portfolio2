@@ -10,7 +10,7 @@ TEACHERS ONLINE DASHBOARD
 The separate Teachers Online Dashboard project card links to https://scoresheet.dev. To change this URL, edit CFG.teachersDashboard near the bottom of index.html.
 
 REXVA DOWNLOAD
-Upload the built offline package to downloads/ and name it exactly REXVA-V1.3.0-offline.zip. The download button becomes available when the file is present. See downloads/README.txt for build-package guidance.
+Upload the built offline package to downloads/ and name it exactly REXVA-V1.4.1-offline.zip. The download button becomes available when the file is present. See downloads/README.txt for build-package guidance.
 
 SCREENSHOTS
 Put the REXVA and teacher-dashboard screenshots in images/ using the exact filenames listed in images/README.txt. Missing screenshots show placeholders automatically.
