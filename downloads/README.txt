@@ -1,4 +1,4 @@
-# REXVA CBT V1.4.0
+# REXVA CBT 1.4.3
 ## Computer-Based Testing System
 
 **Application:** REXVA CBT  
@@ -229,6 +229,6 @@ Do not replace the production database with a blank database when installing an 
 
 ---
 
-**REXVA CBT V1.4.0**  
+**REXVA CBT 1.4.3**  
 *Reliable examination administration through local computer and wireless network access.*
 
