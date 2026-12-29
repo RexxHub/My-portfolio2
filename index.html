@@ -162,6 +162,14 @@ nav.main.open{display:flex}.ib{display:grid}.ghost{display:none}.bar{gap:10px}.b
 .cv{min-width:62px;color:var(--org);font:600 clamp(2.3rem,4vw,3.6rem)/1 var(--sans);letter-spacing:-.04em}.cl{max-width:170px;color:var(--mute);font-size:.78rem;line-height:1.45}
 @media(max-width:760px){.band .wrap{grid-template-columns:1fr}.ci{padding:14px 0!important;border-right:0;border-bottom:1px solid var(--rule)}.ci:last-child{border-bottom:0}}
 @media(prefers-reduced-motion:reduce){.reveal,.reveal.will-reveal{opacity:1;transform:none}*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+[hidden]{display:none!important}
+.score-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.score-shots figure{margin:0}
+.score-shots img,.score-shots .ph{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;border:1px solid var(--rule);background:#111820;display:block}
+.score-shots .ph{display:grid;place-items:center;color:var(--mute);font-size:.85rem;padding:14px;text-align:center}
+.score-shots figcaption{color:var(--mute);font-size:.88rem;margin-top:10px}
+.score-shots figcaption strong{display:block;color:var(--ink)}
+@media(max-width:760px){.score-shots{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -177,7 +185,8 @@ nav.main.open{display:flex}.ib{display:grid}.ghost{display:none}.bar{gap:10px}.b
       <a href="#calculator"><b>Plan your lab</b><span>How many sessions will you need?</span></a>
       <a href="#why"><b>Exam day, offline</b><span>No internet needed during exams</span></a>
       <a href="#about"><b>Custom web apps</b><span>Registration and admin portals</span></a>
-      <a href="https://thewinsscoresheet.rexxhub.xyz/" target="_blank" rel="noopener"><b>The Wins Scoresheet</b><span>Continuous assessment result portal</span></a></div></div>
+      <a href="https://thewinsscoresheet.rexxhub.xyz/" target="_blank" rel="noopener"><b>The Wins Scoresheet</b><span>Continuous assessment result portal</span></a>
+      <a href="https://scoresheet.rexxhub.xyz" target="_blank" rel="noopener"><b>REXVA Scoresheet</b><span>Score entry, computation and result sheets</span></a></div></div>
     <div class="dd"><button aria-expanded="false">Resources</button><div class="panel">
       <a href="downloads/README.txt" target="_blank" rel="noopener"><b>Installation guide</b><span>Four steps to activate</span></a>
       <a href="downloads/REXVA-1.4.3-offline.zip" download><b>Download REXVA</b><span>Windows offline package</span></a>
@@ -215,7 +224,7 @@ nav.main.open{display:flex}.ib{display:grid}.ghost{display:none}.bar{gap:10px}.b
       <div class="row2"><div class="fld"><label for="name">Your name</label><input class="in" id="name" autocomplete="name" required></div>
       <div class="fld"><label for="school">School or organisation</label><input class="in" id="school" autocomplete="organization" required></div></div>
       <div class="fld"><label for="contact">Phone or email</label><input class="in" id="contact" autocomplete="email" required></div>
-      <div class="fld"><label for="topic">I’m interested in</label><select class="in" id="topic"><option>REXVA trial licence</option><option>Planning a school setup</option><option>A custom web application</option><option>IT support</option><option>Software and system upgrade or maintenance</option><option>Virtual assistance</option></select></div>
+      <div class="fld"><label for="topic">I’m interested in</label><select class="in" id="topic"><option>REXVA trial licence</option><option>Planning a school setup</option><option>A custom web application</option><option>IT support</option><option>Software and system upgrade or maintenance</option><option>Virtual assistance</option><option>REXVA Scoresheet</option></select></div>
       <div class="fld upl" id="upl" hidden><label id="upll">Photos of your system or the problem <small>(optional, up to 3)</small></label>
         <div class="slots" role="group" aria-labelledby="upll"><label class="slot"><input type="file" accept="image/*" aria-label="Photo 1"><span class="ph">+<small>Photo 1</small></span><img alt="Photo 1 preview" hidden><button type="button" class="rm" aria-label="Remove photo 1" hidden>✕</button></label><label class="slot"><input type="file" accept="image/*" aria-label="Photo 2"><span class="ph">+<small>Photo 2</small></span><img alt="Photo 2 preview" hidden><button type="button" class="rm" aria-label="Remove photo 2" hidden>✕</button></label><label class="slot"><input type="file" accept="image/*" aria-label="Photo 3"><span class="ph">+<small>Photo 3</small></span><img alt="Photo 3 preview" hidden><button type="button" class="rm" aria-label="Remove photo 3" hidden>✕</button></label></div>
         <p class="hint">Images only, up to 5 MB each. Photos stay on your device until you send them.</p></div>
@@ -249,6 +258,33 @@ nav.main.open{display:flex}.ib{display:grid}.ghost{display:none}.bar{gap:10px}.b
     <div><h3>Software and system upgrade and maintenance</h3><p>Updates, upgrades, clean-ups, backups and regular checks that keep your systems fast, secure and reliable.</p><a class="more" href="#top" data-topic="Software and system upgrade or maintenance">Ask about maintenance →</a></div>
     <div><h3>Virtual assistance</h3><p>Remote administrative support: data entry, documents, scheduling and email handling, so you can focus on your work.</p><a class="more" href="#top" data-topic="Virtual assistance">Ask about virtual assistance →</a></div>
   </div>
+</div></section>
+
+<section id="rexva-scoresheet" style="border-top:1px solid var(--rule)"><div class="wrap">
+  <div class="sh"><h2>REXVA Scoresheet.</h2><p>Record continuous assessment and exam scores, compute totals, grades and positions, and print result sheets. Works alongside REXVA CBT.</p></div>
+  <div class="tiles feat" style="margin-bottom:18px">
+    <div><h3>Score entry</h3><p>Class and subject based entry for continuous assessment and examinations.</p></div>
+    <div><h3>Automatic computation</h3><p>Totals, averages, grades and class positions calculated for you.</p></div>
+    <div><h3>Result sheets</h3><p>Printable and exportable class results and report slips.</p></div>
+  </div>
+  <div class="score-shots">
+    <figure>
+      <img src="images/rexva-scoresheet-1.png" alt="REXVA Scoresheet – score entry" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <div class="ph" hidden>Screenshot coming: score entry</div>
+      <figcaption><strong>Score entry</strong>Entering CA and exam scores by class and subject.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/rexva-scoresheet-2.png" alt="REXVA Scoresheet – computed results" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <div class="ph" hidden>Screenshot coming: computed results</div>
+      <figcaption><strong>Computed results</strong>Totals, grades and positions calculated automatically.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/rexva-scoresheet-3.png" alt="REXVA Scoresheet – printable result sheet" loading="lazy" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <div class="ph" hidden>Screenshot coming: result sheet</div>
+      <figcaption><strong>Result sheet</strong>Printable and exportable class result sheets.</figcaption>
+    </figure>
+  </div>
+  <p style="margin-top:22px"><a class="btn p" href="https://scoresheet.rexxhub.xyz" target="_blank" rel="noopener">Open REXVA Scoresheet ↗</a> <a class="btn" href="#top" data-topic="REXVA Scoresheet">Request a demo</a> <a class="btn" href="#top" data-topic="REXVA Scoresheet">Ask about REXVA Scoresheet</a></p>
 </div></section>
 
 <section class="preview" id="preview"><div class="wrap pv-grid">
@@ -312,7 +348,7 @@ nav.main.open{display:flex}.ib{display:grid}.ghost{display:none}.bar{gap:10px}.b
     <img src="profile.jpg" alt="Ngene Solomon Chukwuemeka" loading="lazy">
     <div><h2 style="font-size:clamp(2.6rem,5vw,4.4rem)">Ngene Solomon Chukwuemeka builds software for <span class="o">real work.</span></h2>
       <p>I build offline and online CBT software, teacher dashboards and practical web applications. I also provide IT support, software and system upgrade and maintenance, and virtual assistance. Recent work includes The Wins Scoresheet, a continuous assessment result portal for senior secondary schools, and a pageant registration and management portal on Google Apps Script and Google Sheets.</p>
-      <p><a class="btn sm p" href="https://thewinsscoresheet.rexxhub.xyz/" target="_blank" rel="noopener">View The Wins Scoresheet ↗</a> <a class="btn sm" href="https://da.gd/regpage" target="_blank" rel="noopener">View registration ↗</a> <a class="btn sm" href="https://da.gd/adminpage" target="_blank" rel="noopener">View admin portal ↗</a></p>
+      <p><a class="btn sm p" href="https://thewinsscoresheet.rexxhub.xyz/" target="_blank" rel="noopener">View The Wins Scoresheet ↗</a> <a class="btn sm" href="https://scoresheet.rexxhub.xyz" target="_blank" rel="noopener">View REXVA Scoresheet ↗</a> <a class="btn sm" href="https://da.gd/regpage" target="_blank" rel="noopener">View registration ↗</a> <a class="btn sm" href="https://da.gd/adminpage" target="_blank" rel="noopener">View admin portal ↗</a></p>
       <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Google Apps Script</span><span>Google Sheets</span><span>Desktop software</span><span>Web applications</span><span>IT support</span><span>System maintenance</span><span>Virtual assistance</span></div></div>
   </div>
 </div></section>
@@ -340,14 +376,14 @@ nav.main.open{display:flex}.ib{display:grid}.ghost{display:none}.bar{gap:10px}.b
   <div class="fg">
     <div><h4>Product</h4><a href="#why">REXVA CBT</a><a href="#preview">Screenshots</a><a href="#calculator">Plan your lab</a><a href="https://rexvaonline.rexxhub.xyz" target="_blank" rel="noopener">Teacher dashboard</a></div>
     <div><h4>Get started</h4><a href="downloads/REXVA-1.4.3-offline.zip" download>Download trial</a><a href="#top">Request licence</a><a href="#cta">Pricing</a></div>
-    <div><h4>Company</h4><a href="#services">Services</a><a href="#about">About</a><a href="#proof">School stories</a><a href="#about">Selected work</a><a href="https://thewinsscoresheet.rexxhub.xyz/" target="_blank" rel="noopener">The Wins Scoresheet</a></div>
+    <div><h4>Company</h4><a href="#services">Services</a><a href="#about">About</a><a href="#proof">School stories</a><a href="#about">Selected work</a><a href="https://thewinsscoresheet.rexxhub.xyz/" target="_blank" rel="noopener">The Wins Scoresheet</a><a href="https://scoresheet.rexxhub.xyz" target="_blank" rel="noopener">REXVA Scoresheet</a></div>
     <div><h4>Resources</h4><a href="downloads/README.txt" target="_blank" rel="noopener">Installation guide</a><a href="#calculator">Lab calculator</a><a href="#videos">Video demos</a><a href="#feedback">Give feedback</a></div>
     <div><h4>Contact</h4><a href="https://wa.me/2348103413362">WhatsApp</a><a href="mailto:solomonchukwuemeka70@gmail.com">Email</a><a href="https://www.facebook.com/share/1K1fvXX1mK/" target="_blank" rel="noopener">Facebook</a></div>
   </div>
   <div class="legal"><span class="lg"><img src="images/rexva-logo.png" alt="Rexx Hub logo">© <span id="year"></span> Rexx Hub</span><span>Softwares . Systems . Connections</span></div>
 </div></footer>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"REXVA CBT","applicationCategory":"EducationalApplication","operatingSystem":"Windows","softwareVersion":"1.3.0"},{"@type":"Person","name":"Ngene Solomon Chukwuemeka","jobTitle":"C.E.O, Rexx Hub","email":"solomonchukwuemeka70@gmail.com"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"REXVA CBT","applicationCategory":"EducationalApplication","operatingSystem":"Windows","softwareVersion":"1.3.0"},{"@type":"SoftwareApplication","name":"REXVA Scoresheet","applicationCategory":"EducationalApplication","operatingSystem":"Web","url":"https://scoresheet.rexxhub.xyz"},{"@type":"Person","name":"Ngene Solomon Chukwuemeka","jobTitle":"C.E.O, Rexx Hub","email":"solomonchukwuemeka70@gmail.com"}]}</script>
 <script>
 const $=id=>document.getElementById(id),WA="2348103413362";
 $("year").textContent=new Date().getFullYear();
